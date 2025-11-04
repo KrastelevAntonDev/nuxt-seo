@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Вы вне сети — Портфолио Антона Крастелева</title>
+    <meta name="theme-color" content="#ffffff">
+    <style>
+      :root{color-scheme: light dark}
+      html,body{height:100%}
+      body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Inter,Ubuntu,Cantarell,Noto Sans,sans-serif;display:grid;place-items:center;background:#fff;color:#111}
+      .card{max-width:520px;margin:2rem;padding:1.5rem 1.25rem;border:1px solid #e5e7eb;border-radius:12px;box-shadow:0 10px 25px rgba(0,0,0,.06)}
+      h1{font-size:1.25rem;margin:0 0 .5rem}
+      p{margin:.5rem 0;color:#444;line-height:1.6}
+      .tips{margin-top:1rem;padding:.75rem;border-radius:8px;background:#f9fafb;color:#333}
+      .actions{margin-top:1rem;display:flex;gap:.75rem;flex-wrap:wrap}
+      a.btn,button.btn{appearance:none;border:0;border-radius:10px;padding:.6rem .9rem;font-weight:600;background:#111;color:#fff;text-decoration:none}
+      .ghost{background:#f3f4f6;color:#111}
+      @media (prefers-color-scheme: dark){body{background:#0b1220;color:#e5e7eb}.card{border-color:#2a2f3a;background:#0f172a;box-shadow:0 10px 25px rgba(0,0,0,.3)}.tips{background:#0b1220;color:#cbd5e1}.ghost{background:#1f2937;color:#e5e7eb}}
+    </style>
+  </head>
+  <body>
+    <main class="card" role="main">
+      <h1>Похоже, нет соединения с интернетом</h1>
+      <p>Эта страница из кеша поможет вам вернуться к работе позже. Как только сеть появится, перезагрузите страницу.</p>
+      <div class="tips">
+        <p>Подсказки:</p>
+        <ul>
+          <li>Проверьте Wi‑Fi или мобильный интернет</li>
+          <li>Попробуйте открыть страницу из закладок</li>
+          <li>Вернитесь на главную и повторите попытку</li>
+        </ul>
+      </div>
+      <div class="actions">
+        <a class="btn" href="/">На главную</a>
+        <button class="btn ghost" onclick="location.reload()">Повторить</button>
+      </div>
+    </main>
+  </body>
+</html>
